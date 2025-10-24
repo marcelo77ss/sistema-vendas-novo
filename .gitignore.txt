@@ -1,0 +1,79 @@
+# Arquivo .gitignore padrão para projetos Java.
+# Baseado em https://github.com/github/gitignore/blob/main/Java.gitignore
+
+# ------------------------------------
+# 1. ARQUIVOS DE BUILD/COMPILAÇÃO
+# ------------------------------------
+
+# Arquivos de classes compiladas (.class) e o diretório de saída
+*.class
+# Arquivos de pacotes (JAR, WAR, EAR)
+*.jar
+*.war
+*.ear
+# Jars de dependências
+/lib/
+
+# Diretório de saída padrão para projetos Maven
+target/
+
+# Diretórios de saída padrão para projetos Gradle
+.gradle/
+build/
+
+# Javadoc
+/doc/
+/docs/apidocs/
+
+# ------------------------------------
+# 2. ARQUIVOS DA IDE (Integração)
+# ------------------------------------
+
+### IntelliJ IDEA ###
+# Arquivos e diretórios da IDEA
+.idea/
+# Arquivos de configurações locais da workspace
+*.iml
+*.iws
+*.ipr
+
+### Eclipse ###
+# Configurações de projeto e workspace
+.project
+.classpath
+.settings/
+# Binários de compilação
+/bin/
+
+### NetBeans ###
+/nbproject/private/
+/build/
+/nbbuild/
+/dist/
+*.orig
+nb-configuration.xml
+
+### VS Code (Visual Studio Code) ###
+# Arquivos de configurações locais da workspace
+.vscode/
+
+# ------------------------------------
+# 3. OUTROS ARQUIVOS DE SISTEMA
+# ------------------------------------
+
+# Arquivos temporários de backup de editores (como Vim ou Emacs)
+*~
+*.bak
+*.swp
+*.swo
+
+# Arquivos de cache de sistemas operacionais (macOS)
+.DS_Store
+
+# ------------------------------------
+# 4. EXCLUSÕES DE TESTES/RELATÓRIOS
+# ------------------------------------
+# Cobertura de código e relatórios de testes
+/test-output/
+/surefire-reports/
+/failsafe-reports/
