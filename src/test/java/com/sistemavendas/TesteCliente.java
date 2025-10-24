@@ -50,7 +50,7 @@ public class TesteCliente {
             
             // 3. Buscar por CPF
             System.out.println("\n--- BUSCANDO POR CPF ---");
-            Cliente encontrado = dao.buscarPorCpf("123.456.789-00");
+            Cliente encontrado = dao.buscarAtivoPorCpf("123.456.789-00");
             if (encontrado != null) {
                 System.out.println("Cliente encontrado: " + encontrado.getNome());
             }
